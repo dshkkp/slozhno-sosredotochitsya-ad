@@ -15,3 +15,9 @@
   --title-decor-color: var(--page-background-color);
   --footer-shadow-color: #ff0070;
 }
+
+@media (min-width: 768px) {
+  :root {
+    --page-padding: 20px;
+  }
+}
