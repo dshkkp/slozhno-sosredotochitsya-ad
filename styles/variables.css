@@ -4,6 +4,7 @@
 */
 
 :root {
+  color-scheme: dark;
   --page-font: 'IBM Plex mono', monospace;
   --page-padding: 10px;
   --page-background-color: #000028;
@@ -12,6 +13,8 @@
   --heading-color: #db00ff;
   --accent-color: #ff0070;
   --decor-color: var(--accent-color);
+  --menu-hover-color: rgb(255 0 112 / 0.4);
+  --indicator-display: flex;
   --title-decor-color: var(--page-background-color);
   --footer-shadow-color: #ff0070;
 }

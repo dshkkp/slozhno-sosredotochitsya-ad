@@ -54,7 +54,7 @@
   position: absolute;
   inset-block-start: var(--page-padding, 10px);
   inset-inline-end: calc(var(--page-padding, 10px) + 9px);
-  display: flex;
+  display: var(--indicator-display, flex);
   align-items: center;
   gap: 10px;
   color: var(--accent-color, #ff0070);
@@ -84,11 +84,28 @@
 .header__theme-menu-button {
   display: block;
   inline-size: 70px;
-  padding: 4px 0;
-  border: 0;
+  padding: 3px 0;
+  border: 1px solid transparent;
   line-height: 1;
   text-transform: lowercase;
   background: transparent;
+  cursor: pointer;
+}
+
+.header__theme-menu-button:hover {
+  outline: 1px solid var(--menu-hover-color, currentColor);
+  outline-offset: -1px;
+}
+
+.header__theme-menu-button:focus-visible {
+  border-block-end-color: currentColor;
+  outline: none;
+}
+
+.header__theme-menu-button_active {
+  outline: 1px solid currentColor;
+  outline-offset: -1px;
+  pointer-events: none;
 }
 
 .display-title {
@@ -137,6 +154,21 @@
 
 .article-card__tip {
   font-weight: 400;
+}
+
+.article-link {
+  text-decoration: none;
+  text-shadow: 2px 2px 0 var(--accent-color, #ff0070);
+}
+
+.article-link:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+.article-link:focus-visible {
+  outline: 1px solid currentColor;
 }
 
 .gallery {
